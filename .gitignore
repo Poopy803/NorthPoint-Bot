@@ -1,0 +1,6 @@
+.env
+node_modules/
+northpoint.db
+northpoint.db-shm
+northpoint.db-wal
+warnings.json
