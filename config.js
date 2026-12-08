@@ -1,4 +1,3 @@
-
 module.exports = {
   roles: {
     owner: '1579687807230804058',
@@ -14,5 +13,9 @@ module.exports = {
   moderation: {
     moderationLogChannel: '1579714950396510218',
     warningLogChannel: '1579714980456960010'
+  },
+
+  welcome: {
+    channel: '1579678586552721510'
   }
 };

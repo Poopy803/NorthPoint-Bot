@@ -1337,5 +1337,19 @@ if (!process.env.DISCORD_TOKEN) {
   console.error('DISCORD_TOKEN is missing. Check your private .env file.');
   process.exit(1);
 }
+client.on('guildMemberAdd', async (member) => {
+  const welcomeChannel = member.guild.channels.cache.get(
+    config.welcome.channel
+  );
 
+  if (!welcomeChannel) return;
+
+  welcomeChannel.send({
+    content: `Welcome to **NorthPoint Student Transportation**, ${member}!
+
+We're glad to have you in our community.
+
+**Moving Students. Connecting Communities.**`
+  });
+});
 client.login(process.env.DISCORD_TOKEN);
